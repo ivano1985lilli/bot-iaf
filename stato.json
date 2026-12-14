@@ -44,11 +44,6 @@
     "prezzo": "5,25 €",
     "disponibile": false
   },
-  "https://www.iafstore.com/it/alce-nero-frollini-di-farro-300-grammi-iaf00105970": {
-    "nome": "Frollini di Farro 300 grammi",
-    "prezzo": "0,96 €",
-    "disponibile": false
-  },
   "https://www.iafstore.com/it/baule-volante-grissotti-semintegrali-alle-olive-130-grammi-iaf00107253": {
     "nome": "Grissotti Semintegrali alle Olive 130 grammi",
     "prezzo": "0,87 €",
@@ -77,11 +72,6 @@
   "https://www.iafstore.com/it/yamamoto-research-l-tirosina-30-compresse-iaf00119897": {
     "nome": "L-tirosina 30 compresse",
     "prezzo": "7,49 €",
-    "disponibile": false
-  },
-  "https://www.iafstore.com/it/yamamoto-nutrition-vitamin-c-1000-90-compresse-iaf00068570": {
-    "nome": "Vitamin C 1000 90 compresse",
-    "prezzo": "13,20 €",
     "disponibile": false
   },
   "https://www.iafstore.com/it/yamamoto-research-cromo-picolinato-30-compresse-iaf00098974": {

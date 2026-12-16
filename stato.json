@@ -34,11 +34,6 @@
     "prezzo": "6,15 €",
     "disponibile": false
   },
-  "https://www.iafstore.com/it/pronutrition-pistacchio-zero-250-grammi-iaf00106925": {
-    "nome": "Pistacchio Zero 250 grammi",
-    "prezzo": "9,74 €",
-    "disponibile": false
-  },
   "https://www.iafstore.com/it/fior-di-loto-alinor-vitariz-besciamella-di-riso-500ml-iaf00093271": {
     "nome": "Alinor - Vitariz - Besciamella di Riso 500ml",
     "prezzo": "0,89 €",
@@ -64,6 +59,11 @@
     "prezzo": "7,49 €",
     "disponibile": false
   },
+  "https://www.iafstore.com/it/yamamoto-nutrition-vitamin-c-1000-90-compresse-iaf00068570": {
+    "nome": "Vitamin C 1000 90 compresse",
+    "prezzo": "13,20 €",
+    "disponibile": false
+  },
   "https://www.iafstore.com/it/yamamoto-research-cromo-picolinato-30-compresse-iaf00098974": {
     "nome": "Cromo picolinato 30 compresse",
     "prezzo": "7,14 €",
@@ -72,6 +72,11 @@
   "https://www.iafstore.com/it/yamamoto-research-iperico-60-compresse-iaf00104414": {
     "nome": "Iperico 60 compresse",
     "prezzo": "9,69 €",
+    "disponibile": false
+  },
+  "https://www.iafstore.com/it/yamamoto-research-acido-ialuronico-exceptionhyalr-jump-60-compresse-iaf00115327": {
+    "nome": "Acido Ialuronico ExceptionHYAL® Jump 60 compresse",
+    "prezzo": "19,14 €",
     "disponibile": false
   }
 }

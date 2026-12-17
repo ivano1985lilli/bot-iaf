@@ -9,6 +9,11 @@
     "prezzo": "1,08 €",
     "disponibile": false
   },
+  "https://www.iafstore.com/it/pronutrition-sfogliatina-multicereali-50-g-p00059622": {
+    "nome": "Sfogliatina Multicereali 50 g",
+    "prezzo": "0,96 €",
+    "disponibile": false
+  },
   "https://www.iafstore.com/it/yamamoto-research-bromelina-30-compresse-iaf00123196": {
     "nome": "Bromelina 30 compresse",
     "prezzo": "10,50 €",
@@ -42,6 +47,11 @@
   "https://www.iafstore.com/it/stilla-stilla-benessere-10-ml-iaf00101668": {
     "nome": "Stilla Benessere 10 ml",
     "prezzo": "2,88 €",
+    "disponibile": false
+  },
+  "https://www.iafstore.com/it/pronutrition-muffin-keto-multicereali-50-g-p00058603": {
+    "nome": "Muffin Keto Multicereali 50 g",
+    "prezzo": "0,90 €",
     "disponibile": false
   },
   "https://www.iafstore.com/it/yamamoto-nutrition-legionarius-720-g-p00057272": {

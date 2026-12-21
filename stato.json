@@ -1,9 +1,4 @@
 {
-  "https://www.iafstore.com/it/yamamoto-nutrition-freaker-24-barrette-da-40-grammi-p00058477": {
-    "nome": "Freaker 24 barrette da 40 grammi",
-    "prezzo": "18,00 €",
-    "disponibile": true
-  },
   "https://www.iafstore.com/it/yamamoto-nutrition-freaker-1-barretta-da-40-grammi-p00058474": {
     "nome": "Freaker 1 barretta da 40 grammi",
     "prezzo": "0,75 €",
@@ -79,6 +74,11 @@
     "prezzo": "7,49 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/yamamoto-nutrition-vitamin-c-1000-90-compresse-iaf00068570": {
+    "nome": "Vitamin C 1000 90 compresse",
+    "prezzo": "13,20 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/yamamoto-research-cromo-picolinato-30-compresse-iaf00098974": {
     "nome": "Cromo picolinato 30 compresse",
     "prezzo": "7,14 €",
@@ -87,6 +87,11 @@
   "https://www.iafstore.com/it/yamamoto-research-iperico-60-compresse-iaf00104414": {
     "nome": "Iperico 60 compresse",
     "prezzo": "9,69 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/yamamoto-research-acido-ialuronico-exceptionhyalr-jump-60-compresse-iaf00115327": {
+    "nome": "Acido Ialuronico ExceptionHYAL® Jump 60 compresse",
+    "prezzo": "19,14 €",
     "disponibile": true
   }
 }

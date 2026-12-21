@@ -49,6 +49,11 @@
     "prezzo": "0,66 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/pronutrition-ciambella-keto-50-g-p00060421": {
+    "nome": "Ciambella Keto 50 g",
+    "prezzo": "0,90 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/yamamoto-research-bromelina-30-compresse-iaf00123196": {
     "nome": "Bromelina 30 compresse",
     "prezzo": "10,50 €",
@@ -57,6 +62,11 @@
   "https://www.iafstore.com/it/yamamoto-research-omega-boost-60-softgel-iaf00123858": {
     "nome": "Omega Boost 60 softgel",
     "prezzo": "29,94 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/baule-volante-biscotti-di-riso-con-cioccolato-al-latte-23-grammi-iaf00107306": {
+    "nome": "Biscotti di Riso con Cioccolato al Latte 23 grammi",
+    "prezzo": "0,38 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/yamamoto-nutrition-legionarius-720-g-p00057272": {

@@ -1,9 +1,4 @@
 {
-  "https://www.iafstore.com/it/yamamoto-nutrition-freaker-1-barretta-da-40-grammi-p00058474": {
-    "nome": "Freaker 1 barretta da 40 grammi",
-    "prezzo": "0,75 €",
-    "disponibile": true
-  },
   "https://www.iafstore.com/it/fior-di-loto-biocroc-mini-gallette-di-mais-biologiche-al-rosmarino-40-grammi-iaf00093266": {
     "nome": "Biocroc - Mini Gallette di Mais Biologiche al Rosmarino 40 grammi",
     "prezzo": "0,45 €",
@@ -64,6 +59,11 @@
     "prezzo": "0,38 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/sauzero-blue-cheese-310-ml-iaf00114398": {
+    "nome": "Blue Cheese 310 ml",
+    "prezzo": "1,95 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/biotech-usa-protein-oatmeal-1000-grammi-p00055941": {
     "nome": "Protein Oatmeal 1000 grammi",
     "prezzo": "6,45 €",
@@ -72,11 +72,6 @@
   "https://www.iafstore.com/it/yamamoto-nutrition-legionarius-720-g-p00057272": {
     "nome": "Legionarius 720 g",
     "prezzo": "20,74 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/yamamoto-research-l-tirosina-30-compresse-iaf00119897": {
-    "nome": "L-tirosina 30 compresse",
-    "prezzo": "7,49 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/yamamoto-research-cromo-picolinato-30-compresse-iaf00098974": {

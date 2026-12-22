@@ -54,9 +54,34 @@
     "prezzo": "29,94 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/alce-nero-bevanda-vegetale-a-base-di-farro-500ml-iaf00110203": {
+    "nome": "Bevanda Vegetale a Base di Farro 500ml",
+    "prezzo": "0,65 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/fior-di-loto-fette-biscottate-con-farina-integrale-bio-300-grammi-iaf00099642": {
+    "nome": "Fette Biscottate Con Farina Integrale Bio 300 grammi",
+    "prezzo": "1,16 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/baule-volante-biscotti-di-riso-con-cioccolato-al-latte-23-grammi-iaf00107306": {
     "nome": "Biscotti di Riso con Cioccolato al Latte 23 grammi",
     "prezzo": "0,38 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/biotech-usa-peanut-butter-crunchy-1000-grammi-iaf00117746": {
+    "nome": "Peanut Butter Crunchy 1000 grammi",
+    "prezzo": "5,25 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/probios-protein-bar-40-g-p00058100": {
+    "nome": "Protein Bar 40 g",
+    "prezzo": "0,71 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/biotech-usa-protein-oatmeal-1000-grammi-p00055941": {
+    "nome": "Protein Oatmeal 1000 grammi",
+    "prezzo": "6,45 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/yamamoto-nutrition-legionarius-720-g-p00057272": {

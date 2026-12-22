@@ -29,11 +29,6 @@
     "prezzo": "11,97 €",
     "disponibile": true
   },
-  "https://www.iafstore.com/it/natural-point-olio-di-borragine-100-perle-gelatinose-iaf00062386": {
-    "nome": "Olio di Borragine 100 perle gelatinose",
-    "prezzo": "6,15 €",
-    "disponibile": true
-  },
   "https://www.iafstore.com/it/baule-volante-focaccia-croccante-alla-cipolla-75-g-iaf00125435": {
     "nome": "Focaccia Croccante alla Cipolla 75 g",
     "prezzo": "0,66 €",
@@ -62,6 +57,11 @@
   "https://www.iafstore.com/it/baule-volante-biscotti-di-riso-con-cioccolato-al-latte-23-grammi-iaf00107306": {
     "nome": "Biscotti di Riso con Cioccolato al Latte 23 grammi",
     "prezzo": "0,38 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/probios-fit-go-arachidi-cranberries-amaranto-e-maca-30-grammi-iaf00113126": {
+    "nome": "Fit&go Arachidi Cranberries Amaranto e Maca 30 grammi",
+    "prezzo": "0,50 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/sauzero-blue-cheese-310-ml-iaf00114398": {

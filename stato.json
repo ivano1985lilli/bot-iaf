@@ -44,16 +44,6 @@
     "prezzo": "29,94 €",
     "disponibile": true
   },
-  "https://www.iafstore.com/it/fior-di-loto-gallette-di-farro-biologiche-120-grammi-iaf00079541": {
-    "nome": "Gallette di Farro Biologiche 120 grammi",
-    "prezzo": "0,65 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/fior-di-loto-fette-biscottate-con-farina-integrale-bio-300-grammi-iaf00099642": {
-    "nome": "Fette Biscottate Con Farina Integrale Bio 300 grammi",
-    "prezzo": "1,16 €",
-    "disponibile": true
-  },
   "https://www.iafstore.com/it/fior-di-loto-bio-merenda-barretta-biologica-mandorle-e-goji-1-barretta-da-30-grammi-iaf00091451": {
     "nome": "Bio Merenda - Barretta Biologica Mandorle e Goji 1 barretta da 30 grammi",
     "prezzo": "0,56 €",
@@ -67,11 +57,6 @@
   "https://www.iafstore.com/it/probios-fit-go-arachidi-cranberries-amaranto-e-maca-30-grammi-iaf00113126": {
     "nome": "Fit&go Arachidi Cranberries Amaranto e Maca 30 grammi",
     "prezzo": "0,50 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/probios-altri-cereali-bio-taralli-mix-legumi-30-grammi-iaf00098131": {
-    "nome": "Altri Cereali - Bio Taralli Mix Legumi 30 grammi",
-    "prezzo": "0,38 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/sauzero-blue-cheese-310-ml-iaf00114398": {

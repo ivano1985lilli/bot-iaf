@@ -64,11 +64,6 @@
     "prezzo": "1,95 €",
     "disponibile": true
   },
-  "https://www.iafstore.com/it/biotech-usa-protein-ice-cream-500-grammi-p00055939": {
-    "nome": "Protein Ice Cream 500 grammi",
-    "prezzo": "6,15 €",
-    "disponibile": true
-  },
   "https://www.iafstore.com/it/yamamoto-nutrition-legionarius-720-g-p00057272": {
     "nome": "Legionarius 720 g",
     "prezzo": "20,74 €",
@@ -92,11 +87,6 @@
   "https://www.iafstore.com/it/yamamoto-research-iperico-60-compresse-iaf00104414": {
     "nome": "Iperico 60 compresse",
     "prezzo": "9,69 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/yamamoto-research-acido-ialuronico-exceptionhyalr-jump-60-compresse-iaf00115327": {
-    "nome": "Acido Ialuronico ExceptionHYAL® Jump 60 compresse",
-    "prezzo": "19,14 €",
     "disponibile": true
   }
 }

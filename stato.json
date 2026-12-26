@@ -44,6 +44,11 @@
     "prezzo": "29,94 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/probios-100-polpa-con-pesca-mela-e-mango-1-cheer-pack-da-100-grammi-iaf00093993": {
+    "nome": "100% Polpa con Pesca, Mela e Mango 1 cheer-pack da 100 grammi",
+    "prezzo": "0,30 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/fior-di-loto-bio-merenda-barretta-biologica-mandorle-e-goji-1-barretta-da-30-grammi-iaf00091451": {
     "nome": "Bio Merenda - Barretta Biologica Mandorle e Goji 1 barretta da 30 grammi",
     "prezzo": "0,56 €",
@@ -66,7 +71,12 @@
   },
   "https://www.iafstore.com/it/bolero-sticks-aloe-vera-12-stick-da-3-grammi-p00057749": {
     "nome": "Sticks - Aloe Vera 12 stick da 3 grammi",
-    "prezzo": "0,93 €",
+    "prezzo": "2,48 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/biotech-usa-protein-ice-cream-500-grammi-p00055939": {
+    "nome": "Protein Ice Cream 500 grammi",
+    "prezzo": "6,15 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/yamamoto-nutrition-legionarius-720-g-p00057272": {

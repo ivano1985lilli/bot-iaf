@@ -29,11 +29,6 @@
     "prezzo": "11,97 €",
     "disponibile": true
   },
-  "https://www.iafstore.com/it/baule-volante-focaccia-croccante-alla-cipolla-75-g-iaf00125435": {
-    "nome": "Focaccia Croccante alla Cipolla 75 g",
-    "prezzo": "0,66 €",
-    "disponibile": true
-  },
   "https://www.iafstore.com/it/yamamoto-research-bromelina-30-compresse-iaf00123196": {
     "nome": "Bromelina 30 compresse",
     "prezzo": "10,50 €",
@@ -44,9 +39,19 @@
     "prezzo": "29,94 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/alce-nero-farrociock-al-latte-2-biscotti-da-14-grammi-iaf00105978": {
+    "nome": "Farrociock al Latte 2 biscotti da 14 grammi",
+    "prezzo": "0,39 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/sauzero-blue-cheese-310-ml-iaf00114398": {
     "nome": "Blue Cheese 310 ml",
     "prezzo": "1,95 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/4-nutrition-temptation-creamy-300-grammi-p00043665": {
+    "nome": "Temptation Creamy 300 grammi",
+    "prezzo": "3,60 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/yamamoto-nutrition-legionarius-720-g-p00057272": {

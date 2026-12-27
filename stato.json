@@ -39,6 +39,11 @@
     "prezzo": "29,94 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/probios-100-polpa-con-pesca-mela-e-mango-1-cheer-pack-da-100-grammi-iaf00093993": {
+    "nome": "100% Polpa con Pesca, Mela e Mango 1 cheer-pack da 100 grammi",
+    "prezzo": "0,30 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/alce-nero-farrociock-al-latte-2-biscotti-da-14-grammi-iaf00105978": {
     "nome": "Farrociock al Latte 2 biscotti da 14 grammi",
     "prezzo": "0,39 €",
@@ -47,6 +52,11 @@
   "https://www.iafstore.com/it/sauzero-blue-cheese-310-ml-iaf00114398": {
     "nome": "Blue Cheese 310 ml",
     "prezzo": "1,95 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/biotech-usa-protein-ice-cream-500-grammi-p00055939": {
+    "nome": "Protein Ice Cream 500 grammi",
+    "prezzo": "6,15 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/4-nutrition-temptation-creamy-300-grammi-p00043665": {
@@ -64,6 +74,11 @@
     "prezzo": "7,49 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/yamamoto-nutrition-vitamin-c-1000-90-compresse-iaf00068570": {
+    "nome": "Vitamin C 1000 90 compresse",
+    "prezzo": "13,20 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/yamamoto-research-cromo-picolinato-30-compresse-iaf00098974": {
     "nome": "Cromo picolinato 30 compresse",
     "prezzo": "7,14 €",
@@ -72,6 +87,11 @@
   "https://www.iafstore.com/it/yamamoto-research-iperico-60-compresse-iaf00104414": {
     "nome": "Iperico 60 compresse",
     "prezzo": "9,69 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/yamamoto-research-acido-ialuronico-exceptionhyalr-jump-60-compresse-iaf00115327": {
+    "nome": "Acido Ialuronico ExceptionHYAL® Jump 60 compresse",
+    "prezzo": "19,14 €",
     "disponibile": true
   }
 }

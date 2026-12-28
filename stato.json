@@ -49,6 +49,11 @@
     "prezzo": "1,95 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/biotech-usa-protein-ice-cream-500-grammi-p00055939": {
+    "nome": "Protein Ice Cream 500 grammi",
+    "prezzo": "6,15 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/4-nutrition-temptation-creamy-300-grammi-p00043665": {
     "nome": "Temptation Creamy 300 grammi",
     "prezzo": "3,60 €",
@@ -64,6 +69,11 @@
     "prezzo": "7,49 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/yamamoto-nutrition-vitamin-c-1000-90-compresse-iaf00068570": {
+    "nome": "Vitamin C 1000 90 compresse",
+    "prezzo": "13,20 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/yamamoto-research-cromo-picolinato-30-compresse-iaf00098974": {
     "nome": "Cromo picolinato 30 compresse",
     "prezzo": "7,14 €",
@@ -72,6 +82,11 @@
   "https://www.iafstore.com/it/yamamoto-research-iperico-60-compresse-iaf00104414": {
     "nome": "Iperico 60 compresse",
     "prezzo": "9,69 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/yamamoto-research-acido-ialuronico-exceptionhyalr-jump-60-compresse-iaf00115327": {
+    "nome": "Acido Ialuronico ExceptionHYAL® Jump 60 compresse",
+    "prezzo": "19,14 €",
     "disponibile": true
   }
 }

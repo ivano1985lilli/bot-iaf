@@ -14,11 +14,6 @@
     "prezzo": "1,16 €",
     "disponibile": true
   },
-  "https://www.iafstore.com/it/bolero-energy-6-bustine-da-7-g-p00060591": {
-    "nome": "Energy 6 bustine da 7 g",
-    "prezzo": "1,08 €",
-    "disponibile": true
-  },
   "https://www.iafstore.com/it/pharmalife-golanil-junior-spray-orale-30ml-iaf00084397": {
     "nome": "Golanil Junior Spray Orale 30ml",
     "prezzo": "3,87 €",
@@ -47,6 +42,11 @@
   "https://www.iafstore.com/it/sauzero-blue-cheese-310-ml-iaf00114398": {
     "nome": "Blue Cheese 310 ml",
     "prezzo": "1,95 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/enerzona-beauty-20-bustine-da-6-g-p00058620": {
+    "nome": "Beauty 20 bustine da 6 g",
+    "prezzo": "8,97 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/yamamoto-nutrition-legionarius-720-g-p00057272": {

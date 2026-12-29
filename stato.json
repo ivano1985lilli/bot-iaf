@@ -14,6 +14,11 @@
     "prezzo": "1,16 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/bolero-energy-6-bustine-da-7-g-p00060591": {
+    "nome": "Energy 6 bustine da 7 g",
+    "prezzo": "1,08 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/pharmalife-golanil-junior-spray-orale-30ml-iaf00084397": {
     "nome": "Golanil Junior Spray Orale 30ml",
     "prezzo": "3,87 €",
@@ -22,6 +27,11 @@
   "https://www.iafstore.com/it/vitalmix-vitalmix-mente-2-x-14-flaconcini-da-10-ml-iaf00102178": {
     "nome": "Vitalmix Mente 2 x 14 flaconcini da 10 ml",
     "prezzo": "11,97 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/specchiasol-serenotte-gocce-20-ml-iaf00098984": {
+    "nome": "SereNotte Gocce 20 ml",
+    "prezzo": "4,35 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/yamamoto-research-bromelina-30-compresse-iaf00123196": {
@@ -39,9 +49,29 @@
     "prezzo": "0,39 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/servivita-salsa-cocktail-320ml-iaf00092231": {
+    "nome": "Salsa Cocktail 320ml",
+    "prezzo": "1,95 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/sauzero-blue-cheese-310-ml-iaf00114398": {
     "nome": "Blue Cheese 310 ml",
     "prezzo": "1,95 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/amix-catua-bolix-100-capsule-iaf00076425": {
+    "nome": "Catua Bolix 100 capsule",
+    "prezzo": "12,60 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/amix-evening-primrose-oil-90-softgels-iaf00105013": {
+    "nome": "Evening Primrose Oil 90 softgels",
+    "prezzo": "6,30 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/amix-musclecore-creatine-magnapower-120-capsule-iaf00088161": {
+    "nome": "MuscleCore - Creatine MagnaPower 120 capsule",
+    "prezzo": "11,10 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/enerzona-beauty-20-bustine-da-6-g-p00058620": {

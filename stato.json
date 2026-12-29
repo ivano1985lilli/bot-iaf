@@ -19,16 +19,6 @@
     "prezzo": "1,08 €",
     "disponibile": true
   },
-  "https://www.iafstore.com/it/pharmalife-golanil-junior-spray-orale-30ml-iaf00084397": {
-    "nome": "Golanil Junior Spray Orale 30ml",
-    "prezzo": "3,87 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/vitalmix-vitalmix-mente-2-x-14-flaconcini-da-10-ml-iaf00102178": {
-    "nome": "Vitalmix Mente 2 x 14 flaconcini da 10 ml",
-    "prezzo": "11,97 €",
-    "disponibile": true
-  },
   "https://www.iafstore.com/it/specchiasol-serenotte-gocce-20-ml-iaf00098984": {
     "nome": "SereNotte Gocce 20 ml",
     "prezzo": "4,35 €",
@@ -42,6 +32,11 @@
   "https://www.iafstore.com/it/yamamoto-research-omega-boost-60-softgel-iaf00123858": {
     "nome": "Omega Boost 60 softgel",
     "prezzo": "29,94 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/la-finestra-sul-cielo-taste-of-nature-organic-fruit-nut-bar-40-grammi-iaf00110295": {
+    "nome": "Taste of Nature - Organic Fruit & Nut Bar 40 grammi",
+    "prezzo": "0,68 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/alce-nero-farrociock-al-latte-2-biscotti-da-14-grammi-iaf00105978": {

@@ -64,11 +64,6 @@
     "prezzo": "4,80 €",
     "disponibile": true
   },
-  "https://www.iafstore.com/it/avene-avene-struccante-delicato-occhi-125ml-125-ml-iaf00101993": {
-    "nome": "Avène Struccante Delicato Occhi 125ml 125 ml",
-    "prezzo": "5,55 €",
-    "disponibile": true
-  },
   "https://www.iafstore.com/it/weider-victory-endurance-iso-carbo-900-g-p00059308": {
     "nome": "Victory Endurance - Iso Carbo 900 g",
     "prezzo": "8,50 €",
@@ -117,6 +112,11 @@
   "https://www.iafstore.com/it/yamamoto-research-omega-boost-60-softgel-iaf00123858": {
     "nome": "Omega Boost 60 softgel",
     "prezzo": "14,97 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/esi-melatonin-pura-gocce-junior-40ml-iaf00104464": {
+    "nome": "Melatonin Pura Gocce Junior 40ml",
+    "prezzo": "4,47 €",
     "disponibile": true
   }
 }

@@ -29,11 +29,6 @@
     "prezzo": "4,35 €",
     "disponibile": true
   },
-  "https://www.iafstore.com/it/gymbeam-barretta-proteica-55-g-p00061053": {
-    "nome": "Barretta Proteica 55 g",
-    "prezzo": "0,66 €",
-    "disponibile": true
-  },
   "https://www.iafstore.com/it/natoo-performance-hmb-3000-mg-90-compresse-iaf00122897": {
     "nome": "Performance - HMB 3000 mg 90 compresse",
     "prezzo": "8,07 €",
@@ -117,6 +112,11 @@
   "https://www.iafstore.com/it/yamamoto-research-omega-boost-60-softgel-iaf00123858": {
     "nome": "Omega Boost 60 softgel",
     "prezzo": "14,97 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/esi-melatonin-pura-gocce-junior-40ml-iaf00104464": {
+    "nome": "Melatonin Pura Gocce Junior 40ml",
+    "prezzo": "4,47 €",
     "disponibile": true
   }
 }

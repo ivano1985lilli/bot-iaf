@@ -19,59 +19,104 @@
     "prezzo": "1,08 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/amix-bcaa-new-generation-liquid-500-ml-p00017488": {
+    "nome": "Bcaa New Generation Liquid 500 ml",
+    "prezzo": "6,00 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/specchiasol-serenotte-gocce-20-ml-iaf00098984": {
     "nome": "SereNotte Gocce 20 ml",
     "prezzo": "4,35 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/gymbeam-barretta-proteica-55-g-p00061053": {
+    "nome": "Barretta Proteica 55 g",
+    "prezzo": "0,66 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/natoo-performance-hmb-3000-mg-90-compresse-iaf00122897": {
+    "nome": "Performance - HMB 3000 mg 90 compresse",
+    "prezzo": "8,07 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/pronutrition-energika-1-barretta-da-40-grammi-p00060874": {
+    "nome": "Energika 1 barretta da 40 grammi",
+    "prezzo": "0,78 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/goovi-live-now-age-later-antiossidante-50-ml-iaf00125032": {
+    "nome": "Live Now, Age Later - Antiossidante 50 ml",
+    "prezzo": "6,57 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/nutrileya-nutridiur-bustine-20-stick-iaf00125018": {
+    "nome": "NutriDiur Bustine 20 stick",
+    "prezzo": "6,45 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/la-roche-posay-lipikar-surgras-pane-repilidante-anti-secchezza-150-grammi-iaf00115206": {
+    "nome": "Lipikar Surgras - Pane Repilidante Anti-secchezza 150 grammi",
+    "prezzo": "3,60 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/nutriva-nac-600-20-buste-iaf00124854": {
+    "nome": "NAC 600 20 buste",
+    "prezzo": "6,00 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/avene-avene-struccante-delicato-occhi-125ml-125-ml-iaf00101993": {
+    "nome": "Avène Struccante Delicato Occhi 125ml 125 ml",
+    "prezzo": "5,55 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/weider-victory-endurance-iso-carbo-900-g-p00059308": {
+    "nome": "Victory Endurance - Iso Carbo 900 g",
+    "prezzo": "8,50 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/avene-cleanance-aqua-gel-opacizzante-50-ml-iaf00121843": {
+    "nome": "Cleanance - Aqua + Gel Opacizzante 50 ml",
+    "prezzo": "8,25 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/bionike-triderm-olio-detergente-400-ml-iaf00120726": {
+    "nome": "Triderm - Olio Detergente 400 ml",
+    "prezzo": "5,07 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/yamamoto-research-bromelina-30-compresse-iaf00123196": {
     "nome": "Bromelina 30 compresse",
-    "prezzo": "10,50 €",
+    "prezzo": "5,25 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/reflower-essential-collage-300-grammi-p00059518": {
+    "nome": "Essential CollAge 300 grammi",
+    "prezzo": "14,07 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/reflower-pure-e-clear-60-capsule-iaf00123598": {
+    "nome": "Pure e Clear 60 capsule",
+    "prezzo": "12,87 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/goovi-focus-gummy-de-stress-e-focus-60-caramelle-iaf00120991": {
+    "nome": "Focus Gummy - De-Stress e Focus 60 caramelle",
+    "prezzo": "7,47 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/goovi-power-gummy-multivitaminico-60-caramelle-iaf00120988": {
+    "nome": "Power Gummy - Multivitaminico 60 caramelle",
+    "prezzo": "7,47 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/goovi-sleepy-gummy-sonno-e-bellezza-pelle-60-caramelle-iaf00120989": {
+    "nome": "Sleepy Gummy - Sonno e Bellezza Pelle 60 caramelle",
+    "prezzo": "7,47 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/yamamoto-research-omega-boost-60-softgel-iaf00123858": {
     "nome": "Omega Boost 60 softgel",
-    "prezzo": "29,94 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/la-finestra-sul-cielo-taste-of-nature-organic-fruit-nut-bar-40-grammi-iaf00110295": {
-    "nome": "Taste of Nature - Organic Fruit & Nut Bar 40 grammi",
-    "prezzo": "0,68 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/alce-nero-farrociock-al-latte-2-biscotti-da-14-grammi-iaf00105978": {
-    "nome": "Farrociock al Latte 2 biscotti da 14 grammi",
-    "prezzo": "0,39 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/sauzero-blue-cheese-310-ml-iaf00114398": {
-    "nome": "Blue Cheese 310 ml",
-    "prezzo": "1,95 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/enerzona-beauty-20-bustine-da-6-g-p00058620": {
-    "nome": "Beauty 20 bustine da 6 g",
-    "prezzo": "8,97 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/yamamoto-nutrition-legionarius-720-g-p00057272": {
-    "nome": "Legionarius 720 g",
-    "prezzo": "20,74 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/yamamoto-research-l-tirosina-30-compresse-iaf00119897": {
-    "nome": "L-tirosina 30 compresse",
-    "prezzo": "7,49 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/yamamoto-research-cromo-picolinato-30-compresse-iaf00098974": {
-    "nome": "Cromo picolinato 30 compresse",
-    "prezzo": "7,14 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/yamamoto-research-iperico-60-compresse-iaf00104414": {
-    "nome": "Iperico 60 compresse",
-    "prezzo": "9,69 €",
+    "prezzo": "14,97 €",
     "disponibile": true
   }
 }

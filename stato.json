@@ -49,11 +49,6 @@
     "prezzo": "6,45 €",
     "disponibile": true
   },
-  "https://www.iafstore.com/it/la-roche-posay-lipikar-surgras-pane-repilidante-anti-secchezza-150-grammi-iaf00115206": {
-    "nome": "Lipikar Surgras - Pane Repilidante Anti-secchezza 150 grammi",
-    "prezzo": "3,60 €",
-    "disponibile": true
-  },
   "https://www.iafstore.com/it/nutriva-nac-600-20-buste-iaf00124854": {
     "nome": "NAC 600 20 buste",
     "prezzo": "6,00 €",
@@ -117,6 +112,11 @@
   "https://www.iafstore.com/it/esi-melatonin-pura-gocce-junior-40ml-iaf00104464": {
     "nome": "Melatonin Pura Gocce Junior 40ml",
     "prezzo": "4,47 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/ultimate-italia-optika-36-capsule-iaf00072671": {
+    "nome": "Optika 36 capsule",
+    "prezzo": "9,87 €",
     "disponibile": true
   }
 }

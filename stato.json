@@ -64,11 +64,6 @@
     "prezzo": "8,50 €",
     "disponibile": true
   },
-  "https://www.iafstore.com/it/avene-cleanance-aqua-gel-opacizzante-50-ml-iaf00121843": {
-    "nome": "Cleanance - Aqua + Gel Opacizzante 50 ml",
-    "prezzo": "8,25 €",
-    "disponibile": true
-  },
   "https://www.iafstore.com/it/bionike-triderm-olio-detergente-400-ml-iaf00120726": {
     "nome": "Triderm - Olio Detergente 400 ml",
     "prezzo": "5,07 €",
@@ -117,6 +112,11 @@
   "https://www.iafstore.com/it/ultimate-italia-optika-36-capsule-iaf00072671": {
     "nome": "Optika 36 capsule",
     "prezzo": "9,87 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/la-finestra-sul-cielo-taste-of-nature-organic-fruit-nut-bar-40-grammi-iaf00110295": {
+    "nome": "Taste of Nature - Organic Fruit & Nut Bar 40 grammi",
+    "prezzo": "0,68 €",
     "disponibile": true
   }
 }

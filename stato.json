@@ -29,11 +29,6 @@
     "prezzo": "4,35 €",
     "disponibile": true
   },
-  "https://www.iafstore.com/it/natoo-performance-hmb-3000-mg-90-compresse-iaf00122897": {
-    "nome": "Performance - HMB 3000 mg 90 compresse",
-    "prezzo": "8,07 €",
-    "disponibile": true
-  },
   "https://www.iafstore.com/it/pronutrition-energika-1-barretta-da-40-grammi-p00060874": {
     "nome": "Energika 1 barretta da 40 grammi",
     "prezzo": "0,78 €",
@@ -81,7 +76,7 @@
   },
   "https://www.iafstore.com/it/reflower-essential-collage-300-grammi-p00059518": {
     "nome": "Essential CollAge 300 grammi",
-    "prezzo": "14,07 €",
+    "prezzo": "37,52 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/reflower-pure-e-clear-60-capsule-iaf00123598": {
@@ -117,6 +112,11 @@
   "https://www.iafstore.com/it/ultimate-italia-optika-36-capsule-iaf00072671": {
     "nome": "Optika 36 capsule",
     "prezzo": "9,87 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/la-finestra-sul-cielo-taste-of-nature-organic-fruit-nut-bar-40-grammi-iaf00110295": {
+    "nome": "Taste of Nature - Organic Fruit & Nut Bar 40 grammi",
+    "prezzo": "0,68 €",
     "disponibile": true
   }
 }

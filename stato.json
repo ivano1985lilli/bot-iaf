@@ -1,7 +1,7 @@
 {
   "https://www.iafstore.com/it/yamamoto-nutrition-freaker-1-barretta-da-40-grammi-p00058474": {
     "nome": "Freaker 1 barretta da 40 grammi",
-    "prezzo": "0,75 €",
+    "prezzo": "1,25 €",
     "disponibile": true
   },
   "https://www.iafstore.com/it/fior-di-loto-biocroc-mini-gallette-di-mais-biologiche-al-rosmarino-40-grammi-iaf00093266": {
@@ -109,14 +109,14 @@
     "prezzo": "4,47 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/metagenics-probactiol-hmo-combi-60-capsule-iaf00107560": {
+    "nome": "Probactiol HMO Combi 60 capsule",
+    "prezzo": "10,80 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/ultimate-italia-optika-36-capsule-iaf00072671": {
     "nome": "Optika 36 capsule",
     "prezzo": "9,87 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/la-finestra-sul-cielo-taste-of-nature-organic-fruit-nut-bar-40-grammi-iaf00110295": {
-    "nome": "Taste of Nature - Organic Fruit & Nut Bar 40 grammi",
-    "prezzo": "0,68 €",
     "disponibile": true
   }
 }

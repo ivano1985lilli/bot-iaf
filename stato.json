@@ -1,9 +1,4 @@
 {
-  "https://www.iafstore.com/it/yamamoto-nutrition-freaker-1-barretta-da-40-grammi-p00058474": {
-    "nome": "Freaker 1 barretta da 40 grammi",
-    "prezzo": "1,25 €",
-    "disponibile": true
-  },
   "https://www.iafstore.com/it/fior-di-loto-biocroc-mini-gallette-di-mais-biologiche-al-rosmarino-40-grammi-iaf00093266": {
     "nome": "Biocroc - Mini Gallette di Mais Biologiche al Rosmarino 40 grammi",
     "prezzo": "0,45 €",
@@ -117,6 +112,11 @@
   "https://www.iafstore.com/it/esi-melatonin-pura-gocce-junior-40ml-iaf00104464": {
     "nome": "Melatonin Pura Gocce Junior 40ml",
     "prezzo": "4,47 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/metagenics-probactiol-hmo-combi-60-capsule-iaf00107560": {
+    "nome": "Probactiol HMO Combi 60 capsule",
+    "prezzo": "10,80 €",
     "disponibile": true
   }
 }

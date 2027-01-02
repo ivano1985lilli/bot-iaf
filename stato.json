@@ -39,6 +39,16 @@
     "prezzo": "0,78 €",
     "disponibile": true
   },
+  "https://www.iafstore.com/it/miamo-age-reverse-refillable-crema-iaf00121811": {
+    "nome": "Age Reverse - Refillable Crema",
+    "prezzo": "45,00 €",
+    "disponibile": true
+  },
+  "https://www.iafstore.com/it/miamo-longevity-cell-care-soft-satin-cream-refill-50-ml-iaf00123184": {
+    "nome": "Longevity - Cell - Care Soft Satin Cream Refill 50 ml",
+    "prezzo": "20,70 €",
+    "disponibile": true
+  },
   "https://www.iafstore.com/it/goovi-live-now-age-later-antiossidante-50-ml-iaf00125032": {
     "nome": "Live Now, Age Later - Antiossidante 50 ml",
     "prezzo": "6,57 €",
@@ -107,16 +117,6 @@
   "https://www.iafstore.com/it/esi-melatonin-pura-gocce-junior-40ml-iaf00104464": {
     "nome": "Melatonin Pura Gocce Junior 40ml",
     "prezzo": "4,47 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/metagenics-probactiol-hmo-combi-60-capsule-iaf00107560": {
-    "nome": "Probactiol HMO Combi 60 capsule",
-    "prezzo": "10,80 €",
-    "disponibile": true
-  },
-  "https://www.iafstore.com/it/la-finestra-sul-cielo-taste-of-nature-organic-fruit-nut-bar-40-grammi-iaf00110295": {
-    "nome": "Taste of Nature - Organic Fruit & Nut Bar 40 grammi",
-    "prezzo": "2,25 €",
     "disponibile": true
   }
 }
